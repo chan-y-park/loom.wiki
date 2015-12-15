@@ -1,8 +1,61 @@
-# To Do List
-* PSL2C implementation
-* Improve GUI.
-  * checkbox for single phase vs. multiple phases.
-  * disable plot button when data is not loaded.
-* Save trivialization data.
-* Test E_6 trivialization.
-* Currently trivialization info is printed to ``stdout``; print it to a file instead.
+# loom to do list
+
+  * adjust mass limit automatically
+  * adjust step near a puncture
+  * Mathematica JSON plotter?
+  * remove process pool
+  * automatically find punctures and analyse them
+  * express the curve using them and the representation.
+    * Use Sage to get symmetric polynomials.
+    * http://www.sagemath.org/doc/reference/combinat/sage/combinat/sf/sf.html#sage.combinat.sf.sf.SymmetricFunctions
+
+## web_loom
+### Urgent 
+
+### framework
+  * set a branch cut as an angled ray and find intersections with branch cuts using CGAL.
+  * mark and skip the phase if it fails to get a spectral network at that phase.
+  * decorate warning messages.
+  * Bokeh tools not working on Chrome.
+    * http://stackoverflow.com/questions/31618177/unable-to-select-bokeh-tools
+  * grace fallback web page when an error occurs.
+  * large file transfer fails.
+    * ''[Mon Nov 16 15:23:43 2015] [error] [client 128.6.24.217] Timeout when reading response headers from daemon process 'loom': /var/www/loom/webmain.wsgi, referer: http://het-math2.physics.rutgers.edu/loom/plot''
+  * figure our how apache2 manages WSGI threads
+    * https://code.google.com/p/modwsgi/wiki/RegisteringCleanupCode
+    * https://docs.python.org/2/library/atexit.html
+  * record the running time, the amount of data, and the uuid in a file
+  * change icon in the title bar of a web browser
+  * remove grandchildren processes and maintain a cpu queue?
+
+### index page
+  * explain how the differentials should be formatted.
+
+### config page
+  * make a check page
+    * goes over only one iteration and draw primary S-walls only.
+    * enable user to input the rotation angle
+  * check the given differentials are right ones.
+
+### progress page
+  * remove n_processes in the progress page
+  * add a progress bar, which will be useful when generating multiple networks.
+  * print the plot size in bytes or make a progress page when drawing/loading a plot
+  * disable buttons when generating spectral networks
+
+### plot page
+
+  * currently rational root components are displayed in floats; change it to strings.
+  * display weight pairs, too, for intersection pairing.
+  * calculate the phase and display it.
+  * prevent vertical zoom-in with wheel.
+  * add title to the plot using description
+  * change slider title
+  * Bokeh tools
+    * reset tool callback
+    * add a reading cursor tool for the bokeh plot
+  * generate button in the plot page not working
+  * redraw branch cut after resizing
+  * make data load page
+  * add no color option to the plot
+  * apply plot_range to bokeh plot
