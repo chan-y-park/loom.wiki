@@ -1,21 +1,22 @@
 # loom to do list
 
+## urgent
+
+## framework
+
+  * create a small C++ code to check the availability of ``CGAL``.
+  * set a branch cut as an angled ray and find intersections with branch cuts using CGAL.
+  * mark and skip the phase if it fails to get a spectral network at that phase.
   * adjust mass limit automatically
   * adjust step near a puncture
   * Mathematica JSON plotter?
   * remove process pool
-  * automatically find punctures and analyse them
-  * express the curve using them and the representation.
-    * Use Sage to get symmetric polynomials.
-    * http://www.sagemath.org/doc/reference/combinat/sage/combinat/sf/sf.html#sage.combinat.sf.sf.SymmetricFunctions
-
-## web_loom
-### Urgent 
+  * automatically find punctures and analyze them
+  * decorate warning messages.
+  * remove grandchildren processes and maintain a cpu queue?
+## web_loom 
 
 ### framework
-  * set a branch cut as an angled ray and find intersections with branch cuts using CGAL.
-  * mark and skip the phase if it fails to get a spectral network at that phase.
-  * decorate warning messages.
   * Bokeh tools not working on Chrome.
     * http://stackoverflow.com/questions/31618177/unable-to-select-bokeh-tools
   * grace fallback web page when an error occurs.
@@ -26,7 +27,6 @@
     * https://docs.python.org/2/library/atexit.html
   * record the running time, the amount of data, and the uuid in a file
   * change icon in the title bar of a web browser
-  * remove grandchildren processes and maintain a cpu queue?
 
 ### index page
   * explain how the differentials should be formatted.
