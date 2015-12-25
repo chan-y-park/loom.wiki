@@ -2,6 +2,9 @@
 
 ## urgent
 
+## README
+  * update the screenshot
+
 ## framework
 
   * create a small C++ code to check the availability of ``CGAL``.
@@ -29,6 +32,8 @@
   * change icon in the title bar of a web browser
 
 ### index page
+  * include ADE paper
+  * include a list of collaborators
   * explain how the differentials should be formatted.
 
 ### config page
