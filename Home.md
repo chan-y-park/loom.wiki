@@ -17,9 +17,8 @@
   * automatically find punctures and analyze them
   * decorate warning messages.
   * remove grandchildren processes and maintain a cpu queue?
-## web_loom 
 
-### framework
+## web framework
   * Bokeh tools not working on Chrome.
     * http://stackoverflow.com/questions/31618177/unable-to-select-bokeh-tools
   * grace fallback web page when an error occurs.
@@ -30,6 +29,8 @@
     * https://docs.python.org/2/library/atexit.html
   * record the running time, the amount of data, and the uuid in a file
   * change icon in the title bar of a web browser
+
+## web UI 
 
 ### index page
   * include ADE paper
