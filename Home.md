@@ -37,6 +37,8 @@
 * include a list of collaborators
   * use SymPy's script
     * https://github.com/sympy/sympy/blob/master/bin/authors_update.py
+    * They use the date order, but the script use the topo order and then reshuffles it by hand to keep it into the date order.
+  * ``git log --date-order --reverse --format="%aN" | awk ' !x[$0]++'``
 * explain how the differentials should be formatted.
 
 ### config page
