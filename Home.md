@@ -7,7 +7,7 @@
 
 ## framework
 
-* create a small C++ code to check the availability of ``CGAL``.
+* modify get_json_data(), set_json_data() to use the same attributes list as get_data_size().
 * set a branch cut as an angled ray and find intersections with branch cuts using CGAL.
 * mark and skip the phase if it fails to get a spectral network at that phase.
 * adjust mass limit automatically
