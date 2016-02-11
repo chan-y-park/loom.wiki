@@ -44,17 +44,16 @@
 ### config page
 * make a check page
   * goes over only one iteration and draw primary S-walls only.
-  * enable user to input the rotation angle
 * check the given differentials are right ones.
 
 ### progress page
-* remove n_processes in the progress page
 * add a progress bar, which will be useful when generating multiple networks.
 * print the plot size in bytes or make a progress page when drawing/loading a plot
-* disable buttons when generating spectral networks
 
 ### plot page
-
+* add a button to put all the infos on the plot.
+* make more mobile-friendly.
+  * add prev/next buttons in addition to the slider, which doesn't work well on a mobile device.
 * currently rational root components are displayed in floats; change it to strings.
 * display weight pairs, too, for intersection pairing.
 * calculate the phase and display it.
