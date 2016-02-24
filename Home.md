@@ -3,15 +3,12 @@
 ## urgent
 
 ## README
-* update the screenshot
 
 ## framework
-
+* take casimir_differentials as {phi_1: u_1, ...} in addition to {1: u_1}, and change the internal structure accordingly.
 * modify get_json_data(), set_json_data() to use the same attributes list as get_data_size().
-* set a branch cut as an angled ray and find intersections with branch cuts using CGAL.
 * mark and skip the phase if it fails to get a spectral network at that phase.
 * adjust mass limit automatically
-* adjust step near a puncture
 * Mathematica JSON plotter?
 * remove process pool
 * automatically find punctures and analyze them
